@@ -23,8 +23,7 @@ Project Tasks:
  5.Visualize customer segmentation as a bar chart
  
  Tools & Libraries: Python, Pandas, numpy, datetime, seaborn, matplotlib
- Covered Topics
- Seaborn (or Excel)
+
+ Covered Topics:
  Feature engineering  |   Segmentation logic   |   Customer analytics
- Bonus:
- Visualize RFM segments with heatmaps or bar charts
+
