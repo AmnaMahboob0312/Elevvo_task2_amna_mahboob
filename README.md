@@ -14,13 +14,13 @@ Project Tasks:
  
  c.Monetary: How much money they spend
  
- 2.Assign scores to each customer using these three metrics
+2.Assign scores to each customer using these three metrics
  
- 3.Group similar customers based on their score
+3.Group similar customers based on their score
  
- 4.Suggest simple marketing ideas for each group (e.g. discounts for loyal buyers, re-engagement for inactive ones)
+4.Suggest simple marketing ideas for each group (e.g. discounts for loyal buyers, re-engagement for inactive ones)
  
- 5.Visualize customer segmentation as a bar chart
+5.Visualize customer segmentation as a bar chart
  
  Tools & Libraries: Python, Pandas, numpy, datetime, seaborn, matplotlib
 
